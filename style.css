@@ -1,0 +1,105 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.container {
+  max-width: 390px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+}
+
+.logo {
+  width: 40px;
+}
+
+.profile {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+h1, h2 {
+  font-weight: 600;
+  color: #222;
+}
+
+p {
+  color: #666;
+}
+
+/* --- Cards e Botões --- */
+.card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 25px;
+  border-radius: 8px;
+  font-weight: 500;
+  text-decoration: none;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-orange {
+  background-color: #ff6600;
+  color: #fff;
+}
+
+.btn-orange-outline {
+  border: 2px solid #ff6600;
+  color: #ff6600;
+  background: transparent;
+}
+
+.btn-red {
+  background-color: #e53935;
+  color: #fff;
+}
+
+.btn-green-outline {
+  border: 2px solid #9ACD32;
+  color: #9ACD32;
+  background: transparent;
+}
+
+/* --- Navegação inferior --- */
+nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  max-width: 390px;
+  background: #fff;
+  border-top: 1px solid #ddd;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #888;
+  text-align: center;
+  font-size: 12px;
+}
+
+nav a.active {
+  color: #ff6600;
+}
